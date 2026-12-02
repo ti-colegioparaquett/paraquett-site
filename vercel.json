@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/sobre-n%C3%B3s", "destination": "/colegio/", "permanent": true },
+    { "source": "/sobre-nos", "destination": "/colegio/", "permanent": true },
+    { "source": "/fale-conosco", "destination": "/contato/", "permanent": true },
+    { "source": "/trabalhe-conosco", "destination": "/talentos/", "permanent": true },
+    { "source": "/cadastro-2024", "destination": "https://matricula.colegioparaquett.com", "permanent": true },
+    { "source": "/matriculas-2025", "destination": "https://matricula.colegioparaquett.com", "permanent": true },
+    { "source": "/termos-e-condi%C3%A7%C3%B5es", "destination": "/privacidade/", "permanent": true },
+    { "source": "/pol%C3%ADtica-de-privacidade", "destination": "/privacidade/", "permanent": true },
+    { "source": "/pol%C3%ADtica-de-cookies", "destination": "/privacidade/", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/talentos", "destination": "https://talentos-pi.vercel.app/talentos" },
+    { "source": "/talentos/:path*", "destination": "https://talentos-pi.vercel.app/talentos/:path*" }
+  ]
+}
