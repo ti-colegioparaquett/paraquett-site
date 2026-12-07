@@ -9,6 +9,7 @@ HTML, CSS e JavaScript puros, sem build. Hospedado no Vercel (projeto estático,
 | Endereço | Arquivo |
 |---|---|
 | `/` | `index.html` (Início) |
+| `/matricula-2027/` | Página da matrícula: formulário de visita (abre o WhatsApp), promoção, Indique e Ganhe e FAQ. `/matricula` redireciona para ela |
 | `/colegio/` | O Colégio Paraquett: história, equipe, missão, visão e valores |
 | `/cursos/` | Educação Infantil, Fundamental I e II (âncoras `#educacao-infantil`, `#fundamental-1`, `#fundamental-2`) |
 | `/ferramentas/` | App e ferramentas digitais (em construção) |

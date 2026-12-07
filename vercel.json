@@ -2,6 +2,17 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "matricula.colegioparaquett.com"
+        }
+      ],
+      "destination": "https://www.colegioparaquett.com/matricula-2027/",
+      "permanent": true
+    },
+    {
       "source": "/talentos",
       "destination": "/talentos/trabalhe-conosco",
       "permanent": false
@@ -28,12 +39,12 @@
     },
     {
       "source": "/cadastro-2024",
-      "destination": "https://matricula.colegioparaquett.com",
+      "destination": "/matricula-2027/",
       "permanent": true
     },
     {
       "source": "/matriculas-2025",
-      "destination": "https://matricula.colegioparaquett.com",
+      "destination": "/matricula-2027/",
       "permanent": true
     },
     {
@@ -55,6 +66,11 @@
       "source": "/trabalhe-conosco",
       "destination": "/talentos/trabalhe-conosco",
       "permanent": true
+    },
+    {
+      "source": "/matricula",
+      "destination": "/matricula-2027/",
+      "permanent": false
     }
   ],
   "rewrites": [
