@@ -420,3 +420,4 @@ p,.intro,.lead,blockquote{text-wrap:pretty}
 /* Limpeza visual: etiquetas de idade como texto simples nos cartões da home */
 .seg-faixa{background:none;color:var(--yellow);padding:0;border-radius:0;font:800 12px/1 var(--f);letter-spacing:.1em;text-transform:uppercase}
 .hero .kicker{margin-bottom:0}
+.wrap>.indique:first-child{margin-top:0}
