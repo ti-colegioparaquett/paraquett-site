@@ -408,3 +408,11 @@ form .btn{width:100%}
   .card-visita .sub{margin:4px 0 14px}
   .card-visita form{gap:10px}
 }
+
+/* Tipografia: quebra de linha equilibrada em títulos e sem palavra sozinha no fim dos parágrafos */
+h1,h2,h3,.tit{text-wrap:balance}
+p,.intro,.lead,blockquote{text-wrap:pretty}
+.mat-hero .lead{max-width:40ch;font-size:clamp(17px,2vw,19px);line-height:1.55;margin-top:20px}
+.mat-hero h1{margin-top:0}
+.promo .kicker{margin-bottom:0}
+.faq-foto:after{display:none}
