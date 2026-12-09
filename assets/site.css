@@ -116,8 +116,6 @@ section.bloco{padding:72px 0}
 .pg-hero h1{font-size:clamp(34px,8vw,64px);font-weight:900;text-transform:uppercase;line-height:.95;margin-top:6px}
 .pg-hero .kicker{color:var(--yellow)}
 .pg-hero p{max-width:56ch;margin:16px 0 0;font-size:clamp(16px,2.2vw,18px);opacity:.95}
-.trilha{font-size:12px;font-weight:700;opacity:.8;margin-bottom:18px}
-.trilha a{text-decoration:none}.trilha a:hover{text-decoration:underline}
 
 /* Faixa rolando */
 .ticker{background:var(--yellow);color:var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0;position:relative;z-index:3;transform:rotate(-1.5deg);margin:-30px -10px 0;box-shadow:0 10px 30px -14px rgba(0,0,0,.35)}
