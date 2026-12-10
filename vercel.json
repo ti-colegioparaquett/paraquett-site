@@ -82,6 +82,11 @@
       "source": "/matricula",
       "destination": "/matricula-2027/",
       "permanent": false
+    },
+    {
+      "source": "/ebooks",
+      "destination": "/ebooks/",
+      "permanent": true
     }
   ],
   "rewrites": [

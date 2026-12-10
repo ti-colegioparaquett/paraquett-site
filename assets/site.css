@@ -419,3 +419,26 @@ p,.intro,.lead,blockquote{text-wrap:pretty}
 .seg-faixa{background:none;color:var(--yellow);padding:0;border-radius:0;font:800 12px/1 var(--f);letter-spacing:.1em;text-transform:uppercase}
 .hero .kicker{margin-bottom:0}
 .wrap>.indique:first-child{margin-top:0}
+
+/* Ebooks (/ebooks/) */
+.ebook-lancamento{display:grid;gap:36px;align-items:center}
+.ebook-capa{max-width:390px;width:100%;justify-self:center}
+.ebook-capa img{width:100%;aspect-ratio:3/4;box-shadow:0 20px 36px -20px rgba(27,28,32,.45)}
+.ebook-preco{font-size:24px;font-weight:800;margin:22px 0 14px}
+.ebook-nota{font-size:13px;color:var(--muted);max-width:48ch}
+.ebooks-pagina .btn:disabled{background:var(--gray);color:var(--muted);box-shadow:none;cursor:not-allowed;transform:none;border:1px solid var(--line)}
+.ebook-sumario{list-style:none;counter-reset:capitulo;display:grid;gap:0;padding:0;margin:32px 0 0;max-width:800px}
+.ebook-sumario li{counter-increment:capitulo;display:flex;gap:20px;align-items:baseline;border-bottom:1px solid #d3d5da;padding:16px 0;font-weight:600}
+.ebook-sumario li:before{content:counter(capitulo,decimal-leading-zero);font-weight:800;color:var(--red);min-width:28px}
+.ebook-amostra{max-width:780px;margin-top:30px;padding:clamp(24px,5vw,44px);gap:22px}
+.ebook-amostra p{font-size:16px;line-height:1.8;color:var(--ink)}
+.ebook-amostra:hover,.ebook-card:hover{transform:none;box-shadow:none}
+.ebook-card img{width:100%;max-width:220px;aspect-ratio:3/4;justify-self:center;margin-bottom:16px}
+.ebook-card h3{font-family:var(--fd);font-size:26px;text-transform:none}
+.ebook-card .ebook-preco{color:var(--ink);font-size:22px;margin:12px 0}
+.ebook-card .btn{justify-self:start}
+.ebook-faq{max-width:850px;margin-top:32px}
+#ebooks-filtros{max-width:360px;margin-top:26px}
+.ebooks-pagina :focus-visible{outline:3px solid var(--red);outline-offset:4px}
+.ebooks-pagina .vivo :focus-visible,.ebooks-pagina .chamada :focus-visible{outline-color:var(--yellow)}
+@media(min-width:900px){.ebook-lancamento{grid-template-columns:.85fr 1.15fr;gap:72px}}
