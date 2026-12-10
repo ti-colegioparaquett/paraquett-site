@@ -17,7 +17,7 @@ HTML, CSS e JavaScript puros, sem build. Hospedado no Vercel (projeto estático,
 | `/contato/` | Formulário que abre o WhatsApp da secretaria, endereço e mapa |
 | `/talentos/` | Banco de talentos (Trabalhe Conosco). Não é deste repositório: o `vercel.json` repassa esse caminho para o app do repositório `talentos` |
 | `/privacidade/` | Política de privacidade |
-| `/bio/` | Página de links para a bio do Instagram. Também abre em `bio.colegioparaquett.com` (o `vercel.json` repassa a raiz desse endereço para `/bio/`). Ícones 3D em `bio/img/` |
+| `/bio/` | Página de links para a bio do Instagram. Também abre em `bio.colegioparaquett.com`, que redireciona para `/bio/` (como o `matricula.colegioparaquett.com`; DNS na Wix). Ícones 3D em `bio/img/` |
 
 Os endereços antigos do Wix (`/sobre-nós`, `/fale-conosco`, `/cadastro-2024` etc.) redirecionam pelo `vercel.json`.
 
