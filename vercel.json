@@ -86,6 +86,16 @@
   ],
   "rewrites": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bio.colegioparaquett.com"
+        }
+      ],
+      "destination": "/bio/index.html"
+    },
+    {
       "source": "/talentos/:path*",
       "destination": "https://talentos-pi.vercel.app/talentos/:path*"
     }
