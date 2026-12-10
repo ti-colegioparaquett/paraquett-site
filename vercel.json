@@ -6,6 +6,28 @@
       "has": [
         {
           "type": "host",
+          "value": "bio.colegioparaquett.com"
+        }
+      ],
+      "destination": "https://www.colegioparaquett.com/bio/",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "bio.colegioparaquett.com"
+        }
+      ],
+      "destination": "https://www.colegioparaquett.com/:path*",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "matricula.colegioparaquett.com"
         }
       ],
@@ -90,16 +112,6 @@
     }
   ],
   "rewrites": [
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "bio.colegioparaquett.com"
-        }
-      ],
-      "destination": "/bio/index.html"
-    },
     {
       "source": "/talentos/:path*",
       "destination": "https://talentos-pi.vercel.app/talentos/:path*"
