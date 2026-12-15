@@ -447,7 +447,7 @@ p,.intro,.lead,blockquote{text-wrap:pretty}
 .ebook-faq{max-width:850px;margin-top:32px}
 #ebooks-filtros{max-width:360px;margin-top:26px}
 .ebooks-pagina :focus-visible{outline:3px solid var(--red);outline-offset:4px}
-.ebooks-pagina .vivo :focus-visible,.ebooks-pagina .chamada :focus-visible{outline-color:var(--yellow)}
+.ebooks-pagina .vivo :focus-visible,.ebooks-pagina .chamada :focus-visible,.eventos-pagina .vivo :focus-visible,.eventos-pagina .chamada :focus-visible{outline-color:var(--yellow)}
 @media(min-width:900px){.ebook-lancamento{grid-template-columns:.85fr 1.15fr;gap:72px}}
 
 /* ---------- Eventos (home) ---------- */

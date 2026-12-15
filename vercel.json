@@ -109,6 +109,11 @@
       "source": "/ebooks",
       "destination": "/ebooks/",
       "permanent": true
+    },
+    {
+      "source": "/eventos",
+      "destination": "/eventos/",
+      "permanent": true
     }
   ],
   "rewrites": [
