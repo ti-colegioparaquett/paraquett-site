@@ -41,3 +41,10 @@ Abra http://localhost:8765.
 
 ## Ebooks
 Atualize preço e checkout no array de `ebooks/ebooks.js` e no HTML estático de `ebooks/index.html`. Preço numérico em BRL, checkout HTTPS. Sem configuração válida, os botões ficam desativados. Atualize também o JSON-LD estático ao preencher o preço. FAQ: cinco respostas pendentes. Audiolivro e edição de 30 páginas não são anunciados nesta vitrine. Nunca envie o PDF pago ou manuscrito completo para este repositório.
+
+## SEO e buscas por IA
+
+- `robots.txt`: libera Google, Bing e os robôs de IA (ChatGPT, Claude, Perplexity, Gemini, Apple). Não bloqueie `OAI-SearchBot`, `Claude-SearchBot` nem `PerplexityBot`: sem eles o colégio some das respostas dessas IAs.
+- `llms.txt`: resumo do colégio em texto simples para assistentes de IA. Atualize quando mudar endereço, horário, segmentos ou a matrícula do ano.
+- `sitemap.xml`: atualize o `lastmod` da página quando mudar o conteúdo dela.
+- Dados estruturados (JSON-LD): a página inicial tem a ficha do colégio (`School`); as outras páginas têm tipo de página e trilha; a matrícula e os ebooks têm `FAQPage` gerado das perguntas da página. Ao mudar endereço, telefone ou horário, altere também o JSON-LD da página inicial e o `llms.txt`.
