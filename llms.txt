@@ -41,6 +41,7 @@
 - [O Colégio Paraquett](https://www.colegioparaquett.com/colegio/): história, equipe, missão, visão e valores
 - [Cursos](https://www.colegioparaquett.com/cursos/): Educação Infantil, Ensino Fundamental I e II
 - [Contato](https://www.colegioparaquett.com/contato/): WhatsApp, e-mail, endereço, horário e mapa
+- [Eventos](https://www.colegioparaquett.com/eventos/): Páscoa, Dia das Mães, Festa Julina, Dia dos Pais, Olimpíada de Matemática, Rock in Paraquett e passeios
 - [Ebooks](https://www.colegioparaquett.com/ebooks/): guias do colégio para as famílias
 - [Ferramentas](https://www.colegioparaquett.com/ferramentas/): aplicativo e estudo digital (em construção)
 - [Trabalhe conosco](https://www.colegioparaquett.com/talentos/trabalhe-conosco): banco de talentos
